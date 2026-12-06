@@ -1,0 +1,50 @@
+{
+ "2020-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/2020.12jigyosho_110_all_20210122205653.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20210122205719_s.zip"
+ },
+ "2021-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/2021.6jigyosho_110_all_20210705131428.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20210705131506.zip"
+ },
+ "2021-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/2021.12jigyosho_110_all_20220106104921.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20220106105009.zip"
+ },
+ "2022-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/2022.6jigyosho_110_all_20220720182727.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20220720182738.csv.zip"
+ },
+ "2022-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20230111180129.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20230111180140.zip"
+ },
+ "2023-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20230703110533.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20230703110545.zip"
+ },
+ "2023-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20240109195003.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20240109195016.zip"
+ },
+ "2024-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20240701185053.zip",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20240701185106.zip"
+ },
+ "2024-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20250106192454.csv",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20250106192515.csv"
+ },
+ "2025-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/001528432.csv",
+  "130": "https://www.mhlw.go.jp/content/12300000/001528435.csv"
+ },
+ "2025-12": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110.csv",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130.csv"
+ },
+ "2026-06": {
+  "110": "https://www.mhlw.go.jp/content/12300000/jigyosho_110_all_20260709180319.csv",
+  "130": "https://www.mhlw.go.jp/content/12300000/jigyosho_130_all_20260709180342.csv"
+ }
+}
